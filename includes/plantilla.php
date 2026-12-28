@@ -50,7 +50,7 @@ function mostrarPie(): void
 {
     ?>
 </main>
-<footer class="pie">Programación Web II · Tarea 6 · PHP + MySQL</footer>
+<footer class="pie">Agencia de Viajes · Proyecto Programación Web II</footer>
 <script src="validaciones.js"></script>
 </body>
 </html>
