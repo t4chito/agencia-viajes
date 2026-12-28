@@ -1,0 +1,2 @@
+# Impide abrir los archivos de configuración y conexión desde el navegador (Apache / XAMPP)
+Require all denied

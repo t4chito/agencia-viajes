@@ -1,0 +1,12 @@
+# Credenciales locales: cada integrante crea su propio archivo a partir de config.example.php
+includes/config.php
+.env
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Registros
+*.log
