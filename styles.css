@@ -364,3 +364,19 @@ summary {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== Búsqueda de vuelos ===== */
+.boton {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  background-color: #0b5394;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.boton:hover {
+  background-color: #073763;
+}
