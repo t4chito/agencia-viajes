@@ -6,6 +6,7 @@ function mostrarEncabezado(string $titulo, string $subtitulo, string $activa): v
 {
     $paginas = [
         "index.php" => "Inicio",
+        "buscar-vuelos.php" => "Buscar vuelos",
         "vuelos.php" => "Vuelos",
         "hoteles.php" => "Hoteles",
         "reservas.php" => "Reservas",
