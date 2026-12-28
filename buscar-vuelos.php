@@ -84,7 +84,7 @@ mostrarEncabezado("Buscar vuelos", "Encuentra el vuelo para tu próximo viaje", 
   <?php elseif (!$vuelos): ?>
     <p class="vacio">No encontramos vuelos con esos datos. Prueba con otra fecha o destino.</p>
   <?php else: ?>
-    <p class="contador"><?= count($vuelos) ?> vuelos encontrados</p>
+    <p class="contador"><?= count($vuelos) ?> <?= count($vuelos) === 1 ? "vuelo encontrado" : "vuelos encontrados" ?></p>
     <div id="results-container">
       <?php foreach ($vuelos as $vuelo): ?>
         <article class="card">
